@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Random User</title>
+</head>
+<style>
+    body{
+        height: 100vh;
+        overflow: hidden;
+        background: linear-gradient(40deg , white , black);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+#getUser{
+    height: 30px;
+    width: 140px;
+    border-radius: 12px;
+    background-color: aqua;
+    border: 2px solid yellow;
+}
+#getUser:hover{
+    cursor: pointer;
+    background-color: rgb(80, 141, 141);
+}
+</style>
+<body>
+  <button id="getUser">Get Random User</button>
+  <div id="userInfo"></div>
+</body>
+</html>
+  <script src="randomApi.js">
+  </script>
+
